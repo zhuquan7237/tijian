@@ -74,7 +74,7 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
 
     implementation("io.coil-kt:coil-compose:2.7.0")
-    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation("com.squareup.okhttp3:okhttp:5.5.1")
     // 列表行内的轻量公式渲染：JLatexMath Android 分支直接出图，比每行挂 WebView 轻得多
     implementation("ru.noties:jlatexmath-android:0.2.0")
 }
