@@ -58,7 +58,7 @@ dependencies {
     androidTestImplementation("junit:junit:4.13.2")
     testImplementation("junit:junit:4.13.2")
     // JVM 单测里 org.json 用真实现，不用 android.jar 的 Stub
-    testImplementation("org.json:json:20240303")
+    testImplementation("org.json:json:20261213")
     val composeBom = platform("androidx.compose:compose-bom:2024.12.01")
     implementation(composeBom)
 
