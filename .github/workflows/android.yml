@@ -28,7 +28,7 @@ jobs:
       - uses: android-actions/setup-android@v3
         with:
           packages: 'platform-tools platforms;android-35 build-tools;34.0.0'
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
       - name: Compile and lint
         run: bash gradlew assembleDebug assembleDebugAndroidTest lintDebug --console=plain
       - uses: actions/upload-artifact@v4
@@ -76,7 +76,7 @@ jobs:
       - uses: android-actions/setup-android@v3
         with:
           packages: 'platform-tools platforms;android-35 build-tools;34.0.0'
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
       - name: Restore original keystore
         env:
           SIGNING_KEY: ${{ secrets.TIJIAN_KEYSTORE_BASE64 }}
